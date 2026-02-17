@@ -1,0 +1,10 @@
+/.venv
+/.vscode
+/.DS_Store
+__pycache__
+.DS_Store
+/.model_cache
+./data
+./results
+.//test_data
+.//sample_out
